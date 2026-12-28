@@ -743,6 +743,11 @@ html[data-theme="light"] .lp-aurora {
   margin: 0;
   text-align: left;
 }
+.lp-faq__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
 .lp-faq details {
   border-bottom: 1px solid var(--border);
 }
@@ -761,8 +766,10 @@ html[data-theme="light"] .lp-aurora {
 }
 .lp-faq summary::after {
   content: "+";
+  flex-shrink: 0;
   font-family: var(--font-mono);
   font-size: 1.1rem;
+  line-height: 1;
   color: var(--text-subtle);
   transition: transform 0.2s ease;
 }
@@ -772,6 +779,8 @@ html[data-theme="light"] .lp-aurora {
 .lp-faq details p {
   padding: 0 2rem 1.2rem 0;
   font-size: 0.93rem;
+  line-height: 1.6;
+  color: var(--text-muted);
 }
 
 .lp-cta {
@@ -875,6 +884,9 @@ html[data-theme="light"] .lp-aurora {
   }
   .lp-section {
     padding: 4rem 0;
+  }
+  .lp-faq {
+    gap: 1.75rem;
   }
   .lp-bento,
   .lp-steps,

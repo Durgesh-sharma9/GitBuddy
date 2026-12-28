@@ -703,10 +703,10 @@ html[data-theme="dark"] .lb-rank--3 {
   display: none;
 }
 .lp-faq summary {
-  padding: 1.1rem 1.25rem;
+  padding: 1.15rem 1.4rem;
 }
 .lp-faq details p {
-  padding: 0 1.25rem 1.2rem;
+  padding: 0 1.4rem 1.25rem;
 }
 .score-badge h3 {
   white-space: nowrap;
@@ -732,10 +732,10 @@ html[data-theme="dark"] .lb-rank--3 {
   }
   .lp-faq summary {
     min-height: 3.25rem;
-    padding: 0.9rem 1rem;
+    padding: 1rem 1.25rem;
   }
   .lp-faq details p {
-    padding: 0 1rem 1rem;
+    padding: 0 1.25rem 1.15rem;
   }
   /* Comfortable tap targets in the footer. */
   .lp-footer__cols a {

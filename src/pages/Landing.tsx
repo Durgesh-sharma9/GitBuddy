@@ -338,7 +338,7 @@ export default function Landing() {
               <span className="eyebrow">FAQ</span>
               <h2>Questions, answered</h2>
             </header>
-            <div>
+            <div className="lp-faq__list">
               {FAQ.map((f) => (
                 <details key={f.q}>
                   <summary>{f.q}</summary>
